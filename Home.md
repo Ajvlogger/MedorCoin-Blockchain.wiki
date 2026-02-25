@@ -19,7 +19,6 @@
     font-weight: bold;
   }
 
-  /* Service blocks with background and contrasting font color */
   .wallet { background: #ffd700; color: #003300; }      /* gold bg, dark green font */
   .mining { background: #ffa500; color: #003300; }      /* orange bg, dark green font */
   .courses { background: #87ceeb; color: #003366; }     /* sky blue bg, dark blue font */
@@ -39,11 +38,6 @@
     margin: 20px auto;
     font-size: 0.9em;
   }
-
-  h1, h2 {
-    margin-bottom: 20px;
-  }
-
 </style>
 
 <div class="service-section wallet">
