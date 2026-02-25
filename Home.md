@@ -1,44 +1,19 @@
-# ![MedorCoin Logo](https://medorcoin.invisible-m.com/assets/logo.png) MedorCoin Blockchain
+Home
+Edit
+New page
+Jump to bottom
+Ajvlogger edited this page last week • 1 revision
+MedorCoin - Blockchain Welcome to the MedorCoin wiki.
+﻿﻿Install: Install
+﻿﻿Mobile Mining: Mobile Mining
+﻿﻿Create a Token (Developers): Create Wallet
++ Add a custom footer
+- Pages
+Find a page or section...
+Home
++ Add a custom sidebar
+Clone this wiki locally
+https://github
+/MedorCoir
 
-<div style="background: linear-gradient(135deg, #0ff, #08f); padding: 20px; border-radius: 15px; color: #fff; text-align: center; font-family: 'Segoe UI', sans-serif;">
-  <h2>Welcome to the Future of Decentralized Finance</h2>
-  <p>Mine, build, and explore the MedorCoin blockchain with ease.</p>
-</div>
-
----
-
-## 🌟 Quick Links
-
-- **Install MedorCoin** – Set up your node on desktop or mobile  
-- **Mobile Mining** – Earn MedorCoin safely on your device  
-- **Create a Coin (Developers)** – Launch your own fork with LevelDB backend  
-
----
-
-## 🎨 Highlights
-
-<div style="display: flex; gap: 15px; flex-wrap: wrap;">
-  <div style="flex:1; background:#0a0a0a; color:#0ff; padding:15px; border-radius:10px; text-align:center;">
-    ⚡ **Fast & Secure**<br>LevelDB core storage
-  </div>
-  <div style="flex:1; background:#0a0a0a; color:#08f; padding:15px; border-radius:10px; text-align:center;">
-    🔒 **2FA Authentication**<br>Email-based login security
-  </div>
-  <div style="flex:1; background:#0a0a0a; color:#0ff; padding:15px; border-radius:10px; text-align:center;">
-    🌐 **API & SDK**<br>Integrate MedorCoin anywhere
-  </div>
-</div>
-
----
-
-## 🖥 Navigation Sidebar
-
-- Home  
-- Install  
-- Mobile Mining  
-- Create a Coin (Developers)  
-- FAQ  
-- API Reference  
-- Community  
-
-> Sidebar can be styled in GitHub wiki settings with collapsible/highlight effects.
+Make this page look more lively and attractive. You know very professional at the same time very high-tech technology and then also put the middle coin logo remember and then fix that custom side bow slide bow whatever that is make it look really attractive. No wonder nobody is taking a look at this Blockchain.
